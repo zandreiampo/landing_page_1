@@ -5,7 +5,10 @@ import { Inter } from "next/font/google";
 const inter = Inter({ subsets: ["latin"], weight: ["400", "700"] });
 
 export const metadata: Metadata = {
-  title: "Modern Design Tool Landing Page",
+  title: "Layers Landing Page",
+  icons:{
+    icon: '/layers_icon.png'
+  }
 };
 
 export default function RootLayout({

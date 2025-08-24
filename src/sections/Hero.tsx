@@ -37,7 +37,7 @@ export default function Hero() {
       [rightPointerScope.current, {x:175,y:0}, {duration:0.5}],
       [rightPointerScope.current, {x:0,y:[0,20,0]}, {duration:0.5}]
     ])
-  }, []);
+  });
 
   return (
     <section id="Home" className="py-24 overflow-x-clip mt-24" style={{cursor: `url(${cursorYou.src}), auto`}}>
@@ -102,7 +102,7 @@ export default function Hero() {
         </h1>
 
         <p className="text-center text-xl text-white/50 mt-8 max-w-2xl mx-auto">
-          Design tools shouldn't slow you down. Layers combine powerful features
+          Design tools shouldn&apos;t slow you down. Layers combine powerful features
           with an intuitive that keep you in your creative flow.
         </p>
 

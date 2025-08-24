@@ -1,10 +1,13 @@
 {
+  "homepage": "https://zandreiampo.github.io/landing_page_1",
   "name": "saas_page",
   "version": "0.1.0",
   "private": true,
   "scripts": {
     "dev": "next dev --turbopack",
-    "build": "next build --turbopack",
+    "predeploy": "npm run build",
+    "deploy": "gh-pages -d out",
+    "build": "next build",
     "start": "next start",
     "lint": "eslint"
   },

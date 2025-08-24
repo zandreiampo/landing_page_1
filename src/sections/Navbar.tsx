@@ -5,7 +5,6 @@ import Button from "@/components/Button";
 import { AnimatePresence, motion } from "framer-motion";
 
 import logoImage from "@/assets/images/logo.svg";
-import menuImage from "@/assets/images/menu.svg";
 import { useState } from "react";
 import { twMerge } from "tailwind-merge";
 
